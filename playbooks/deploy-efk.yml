@@ -1,0 +1,8 @@
+- name: Deploy EFK stack
+  hosts: all
+  become: yes
+
+  roles:
+    - elasticsearch
+    - kibana
+    - fluent-bit

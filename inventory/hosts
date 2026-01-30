@@ -1,0 +1,6 @@
+[master]
+host0 ansible_host=192.168.126.100 ansible_user=devops
+
+[all:vars]
+ansible_become=true
+ansible_become_method=sudo

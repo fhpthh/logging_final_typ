@@ -1,0 +1,5 @@
+- name: Deploy Kibana Deployment
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/kibana/kibana_deployment.yml
+
+- name: Deploy Kibana Service
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/kibana/kibana_service.yml

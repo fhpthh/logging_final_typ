@@ -1,0 +1,8 @@
+- name: Create logging namespace
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/logging_namespace.yml
+
+- name: Deploy Elasticsearch Service
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/elastic_search/elastic_service.yml
+
+- name: Deploy Elasticsearch StatefulSet
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/elastic_search/elastic_statefulset.yml

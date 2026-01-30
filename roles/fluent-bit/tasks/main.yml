@@ -1,0 +1,14 @@
+- name: Deploy Fluent Bit ServiceAccount
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/fluent-bit/fluent_service_account.yml
+
+- name: Deploy Fluent Bit Role
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/fluent-bit/fluent_role.yml
+
+- name: Deploy Fluent Bit RoleBinding
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/fluent-bit/fluent-bit-role-binding.yml
+
+- name: Deploy Fluent Bit ConfigMap
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/fluent-bit/fluent_configMap.yml
+
+- name: Deploy Fluent Bit DaemonSet
+  command: kubectl apply -f /home/devops/projects/lab-k3s/lab8/logging/fluent-bit/fluent_daemonset.yml
